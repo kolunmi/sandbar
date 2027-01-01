@@ -10,7 +10,7 @@ dwm-like bar for [river](https://github.com/riverwm/river).
 * libwayland-client
 * libwayland-cursor
 * pixman
-* fcft
+* fcft >= 3.3.1
 
 ## Installation
 
